@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "329675736751",
+    "project_id": "the-delihub",
+    "storage_bucket": "the-delihub.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:329675736751:android:c6ce82f9df7b1dadedb65a",
+        "android_client_info": {
+          "package_name": "com.thedelihub.the_delihub"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "329675736751-qe6nad2lbn0cpvhpthn3ig4bfcucis3l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4NwqRi9rVhrKFcBlKDvudWL038ZnPdnU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "329675736751-qe6nad2lbn0cpvhpthn3ig4bfcucis3l.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
